@@ -9,7 +9,7 @@ title: "Layer 2: AST + LSP Bindings"
 # Layer 2: AST + LSP Bindings
 
 <div class="atlas-metadata">
-Category: <strong>Structural</strong> | Generated: 2026-03-25T02:50:00+00:00
+Category: <strong>Structural</strong> | Generated: 2026-03-25T03:03:00+00:00
 </div>
 
 ## Map
@@ -88,6 +88,8 @@ Category: <strong>Structural</strong> | Generated: 2026-03-25T02:50:00+00:00
 - 14689 total definitions across all files
 - 419 potentially dead definitions (2.9% of total)
 - 1948 files without `__all__` exports
+- `src/amplihack/rust_trial.py` is now an active install/bootstrap seam, not dead experimental code
+- `rust_trial.py` integrates with `launcher.copilot` to provision isolated-home Copilot dependencies before delegating to the Rust binary
 
 ## Detail
 
