@@ -1049,14 +1049,11 @@ def _common_launcher_startup(args: "argparse.Namespace") -> None:
     _ensure_rust_recipe_runner()
 
     # 4. SDK dependency check
-    try:
-        from .dep_check import ensure_sdk_deps
+    from .dep_check import ensure_sdk_deps
 
-        dep_result = ensure_sdk_deps()
-        if not dep_result.all_ok:
-            logger.warning("Some SDK deps could not be installed: %s", dep_result.missing)
-    except Exception as e:
-        logger.debug("SDK dep check skipped: %s", e)
+    dep_result = ensure_sdk_deps()
+    if not dep_result.all_ok:
+        logger.warning("Some SDK deps could not be installed: %s", dep_result.missing)
 
     # 5. Power-steering re-enable prompt (#2544)
     try:
